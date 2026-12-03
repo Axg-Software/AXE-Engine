@@ -9,7 +9,7 @@ Written by [Axuko](https://github.com/Ethan-makes-music?tab=repositories)
 ### Changed
 - Updated all code to work with the newest haxeflixel version
 ### Fixed
-- When you go to the options menu from the pause menu when you go back it will not send you back to the menu (IN PROGRESS)
+- When you go to the options menu from the pause menu when you go back it will not send you back to the menu
 
 ## V1.7.1 - 8-31-26
 ### Changed
