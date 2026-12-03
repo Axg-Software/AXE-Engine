@@ -13,11 +13,11 @@ class InitState extends FlxState
 
 		if (FlxG.save.data.skipSplashScreen == "Yes")
 		{
-			FlxG.switchState(new MenuState());
+			FlxG.switchState(MenuState.new);
 		}
 		else if (FlxG.save.data.skipSplashScreen == null || FlxG.save.data.skipSplashScreen == "No")
 		{
-			FlxG.switchState(new SplashScreenState());
+			FlxG.switchState(SplashScreenState.new);
 		}
 	}
 }

@@ -2,7 +2,6 @@ package states;
 
 import axe.objects.AxH;
 import axe.objects.WaterMark;
-import flixel.FlxBasic;
 import flixel.FlxG;
 import flixel.FlxState;
 import flixel.text.FlxText;
@@ -11,13 +10,12 @@ import openfl.system.System;
 
 class MenuState extends FlxState
 {
-	var menuText:FlxText = new FlxText(0, 0, FlxG.width, "[GAME TITLE HERE]", 0);
-	var startButton:FlxText = new FlxText(0, 128, FlxG.width, "New Game", 0);
-	var creditsButton:FlxText = new FlxText(0, 192, FlxG.width, "Credits", 0);
-	var optionsButton:FlxText = new FlxText(0, 256, FlxG.width, "Options", 0);
+	var menuText:FlxText = new FlxText(0, 0, FlxG.width, "[GAME TITLE HERE]");
+	var startButton:FlxText = new FlxText(0, 128, FlxG.width, "New Game");
+	var creditsButton:FlxText = new FlxText(0, 192, FlxG.width, "Credits");
+	var optionsButton:FlxText = new FlxText(0, 256, FlxG.width, "Options");
 	var exitButton:FlxText = new FlxText(0, 320, FlxG.width, "Exit");
 	var waterMark:FlxText;
-	var axh:FlxBasic;
 
 	override function create()
 	{
@@ -52,28 +50,21 @@ class MenuState extends FlxState
 			remove(waterMark);
 		}
 
-		if (FlxG.keys.pressed.E && FlxG.keys.pressed.D) // DELETE SOON
-		{
-			FlxG.save.erase();
-			FlxG.save.flush();
-			System.exit(69);
-		}
-
 		if (FlxG.mouse.overlaps(startButton) && FlxG.mouse.justPressed)
 		{
-			FlxG.switchState(new PlayState());
+			FlxG.switchState(PlayState.new);
 		}
 		else if (FlxG.mouse.overlaps(creditsButton) && FlxG.mouse.justPressed)
 		{
-			FlxG.switchState(new CreditState());
+			FlxG.switchState(CreditState.new);
 		}
 		else if (FlxG.mouse.overlaps(optionsButton) && FlxG.mouse.justPressed)
 		{
-			FlxG.switchState(new OptionsState());
+			FlxG.switchState(OptionsState.new);
 		}
 		else if (FlxG.mouse.overlaps(exitButton) && FlxG.mouse.justPressed)
 		{
-			System.exit(69);
+			System.exit(0);
 		}
 
 		AxH.changeColorOfButtonWhenHovering(startButton, FlxColor.RED, FlxColor.WHITE);

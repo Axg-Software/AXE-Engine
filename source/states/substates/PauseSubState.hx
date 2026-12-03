@@ -5,15 +5,14 @@ import flixel.FlxG;
 import flixel.FlxSubState;
 import flixel.text.FlxText;
 import flixel.util.FlxColor;
-import openfl.system.System;
 
 class PauseSubState extends FlxSubState
 {
-	var pauseText:FlxText = new FlxText(0, 100, FlxG.width, "PAUSED", 64);
+	var pauseText:FlxText = new FlxText(0, 100, FlxG.width, "PAUSED");
 	// Difference between all of the buttons is 64
-	var backText:FlxText = new FlxText(0, 228, FlxG.width, "Continue", 32);
-	var optionsText:FlxText = new FlxText(0, 292, FlxG.width, "Options", 32);
-	var exitText:FlxText = new FlxText(0, 356, FlxG.width, "Exit to menu", 32);
+	var backText:FlxText = new FlxText(0, 228, FlxG.width, "Continue");
+	var optionsText:FlxText = new FlxText(0, 292, FlxG.width, "Options");
+	var exitText:FlxText = new FlxText(0, 356, FlxG.width, "Exit to menu");
 
 	public function new()
 	{
@@ -44,11 +43,11 @@ class PauseSubState extends FlxSubState
 		}
 		else if (FlxG.mouse.overlaps(optionsText) && FlxG.mouse.justPressed)
 		{
-			FlxG.switchState(new OptionsState());
+			openSubState(new OptionsSubState());
 		}
 		else if (FlxG.mouse.overlaps(exitText) && FlxG.mouse.justPressed)
 		{
-			FlxG.switchState(new MenuState());
+			FlxG.switchState(MenuState.new);
 		}
 
 		AxH.changeColorOfButtonWhenHovering(backText, FlxColor.RED, FlxColor.WHITE);

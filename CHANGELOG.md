@@ -3,6 +3,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 Written by [Axuko](https://github.com/Ethan-makes-music?tab=repositories)
 
+## V1.7.2 - 12-2-26
+### Added
+- A bug text file that shows all known bugs in the game
+### Changed
+- Updated all code to work with the newest haxeflixel version
+### Fixed
+- When you go to the options menu from the pause menu when you go back it will not send you back to the menu (IN PROGRESS)
+
 ## V1.7.1 - 8-31-26
 ### Changed
 - The text in the splashscreen from `"Nexus Delivery"` to `"AXE Engine"`

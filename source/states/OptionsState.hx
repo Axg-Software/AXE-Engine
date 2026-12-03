@@ -97,7 +97,7 @@ class OptionsState extends FlxState
 		if (FlxG.mouse.overlaps(backToMenu2) && FlxG.mouse.justPressed)
 		{
 			applySettings(skipSplashScreenDsc.text);
-			FlxG.switchState(new MenuState());
+			FlxG.switchState(MenuState.new);
 		}
 
 		if (FlxG.mouse.overlaps(skipSplashScreenDsc) && FlxG.mouse.justPressed)
@@ -134,7 +134,7 @@ class OptionsState extends FlxState
 			{
 				eraseButtonSelectable = true;
 				FlxG.save.erase();
-				FlxG.switchState(new MenuState());
+				FlxG.switchState(MenuState.new);
 			}
 			else if (FlxG.keys.justPressed.N)
 			{

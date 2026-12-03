@@ -17,8 +17,8 @@ class SplashScreenState extends FlxState
 	// Other Vars
 	var axgLogo:FlxSprite = new FlxSprite(530, 270, AssetPaths.axgicon__png);
 
-	var introText:FlxText = new FlxText(0, 300, FlxG.width, "AXG Software", 64);
-	var sToSkip:FlxText = new FlxText(0, 0, FlxG.width, "S to skip", 16);
+	var introText:FlxText = new FlxText(0, 300, FlxG.width, "AXG Software");
+	var sToSkip:FlxText = new FlxText(0, 0, FlxG.width, "S to skip");
 
 	override function create() // make the aplha fade instead of it going to black
 	{
@@ -43,7 +43,7 @@ class SplashScreenState extends FlxState
 
 		if (FlxG.keys.justPressed.S)
 		{
-			FlxG.switchState(new MenuState());
+			FlxG.switchState(MenuState.new);
 		}
 	}
 
@@ -63,6 +63,6 @@ class SplashScreenState extends FlxState
 
 	function onComplete3()
 	{
-		FlxG.switchState(new MenuState());
+		FlxG.switchState(MenuState.new);
 	}
 }
